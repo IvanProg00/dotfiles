@@ -15,18 +15,20 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/stablyai/orca.git",
       "skillPath": "skills/orchestration/SKILL.md",
-      "skillFolderHash": "a7bef59094d3384510bbfbd56990615c0d8c1327",
+      "skillFolderHash": "57a35ceb77c17020417f2944195217fda9dd6676",
       "installedAt": "2026-07-25T11:28:24.839Z",
-      "updatedAt": "2026-11-01T12:14:17.269Z"
+      "updatedAt": "2026-11-26T08:53:26.606Z",
+      "commit": "1ec2eb7579f6fcce45374db6b664ef3d8b5ad163"
     },
     "orca-cli": {
       "source": "stablyai/orca",
       "sourceType": "github",
       "sourceUrl": "https://github.com/stablyai/orca.git",
       "skillPath": "skills/orca-cli/SKILL.md",
-      "skillFolderHash": "e96accd66bb1e31ca7a859d18013b28be295f97e",
+      "skillFolderHash": "70ddf79410e4d5edfa1a169dfc21666366ba3675",
       "installedAt": "2026-07-25T12:42:54.862Z",
-      "updatedAt": "2026-10-28T08:31:24.752Z"
+      "updatedAt": "2026-11-26T08:53:28.330Z",
+      "commit": "1ec2eb7579f6fcce45374db6b664ef3d8b5ad163"
     },
     "AudioIntel Platform": {
       "source": "hiyainc-labs/hiya-claude-plugins",
@@ -69,81 +71,68 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/general/hiya-devtools/skills/kubernetes-resources/SKILL.md",
-      "skillFolderHash": "469b8f4c11c806a553f5959ec9e55d3b04bba74b",
+      "skillFolderHash": "2450796b553536f07d833ace97c11053662933a8",
       "installedAt": "2026-07-29T07:09:56.482Z",
-      "updatedAt": "2026-10-14T11:17:49.701Z"
-    },
-    "computer-use": {
-      "source": "stablyai/orca",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/stablyai/orca.git",
-      "skillPath": "skills/computer-use/SKILL.md",
-      "skillFolderHash": "b59f27370a41225c22127e91da0c91cd2519f217",
-      "installedAt": "2026-08-02T06:11:53.203Z",
-      "updatedAt": "2026-09-23T18:50:03.544Z"
-    },
-    "create-pull-request": {
-      "source": "cline/cline",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cline/cline.git",
-      "skillPath": ".agents/skills/create-pull-request/SKILL.md",
-      "skillFolderHash": "1bad999b8a6ebf8352b072b5d30fe6bd0f5ddc6e",
-      "installedAt": "2026-08-09T17:29:47.572Z",
-      "updatedAt": "2026-08-09T17:29:47.572Z"
+      "updatedAt": "2026-11-03T08:29:31.206Z"
     },
     "EasyDeploy Debug": {
       "source": "hiyainc-labs/hiya-claude-plugins",
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/general/easydeploy/skills/easydeploy-debug/SKILL.md",
-      "skillFolderHash": "07f5d1109807677f8847c661c7f93046f7714571",
+      "skillFolderHash": "6a8fb12b4c61fb808953b51d193d8b69e723d6ff",
       "installedAt": "2026-09-18T08:08:15.026Z",
-      "updatedAt": "2026-09-18T08:08:15.026Z"
+      "updatedAt": "2026-11-24T08:05:08.167Z",
+      "commit": "c3fd3f91bd022766bc1c9092361640ba78bd7fd0"
     },
     "EasyDeploy Primer": {
       "source": "hiyainc-labs/hiya-claude-plugins",
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/general/easydeploy/skills/easydeploy-primer/SKILL.md",
-      "skillFolderHash": "96655ff0f3ee8015bc84652d1220e448443b9b9f",
+      "skillFolderHash": "dd7bba1f7b8ba8622658a928a5fa0d511393f079",
       "installedAt": "2026-09-18T08:08:15.031Z",
-      "updatedAt": "2026-09-18T08:08:15.031Z"
+      "updatedAt": "2026-11-25T14:49:12.449Z",
+      "commit": "d9ccd7fa3a168b2496c4fc6d3f0dff4a779d67c7"
     },
     "EasyDeploy Secrets": {
       "source": "hiyainc-labs/hiya-claude-plugins",
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/general/easydeploy/skills/easydeploy-secrets/SKILL.md",
-      "skillFolderHash": "35673f247f1f4c3d322b0f4fe4bcdc78e4f0d39c",
+      "skillFolderHash": "15118bf2559b918e761b564e376ace020f2125b3",
       "installedAt": "2026-09-18T08:08:15.033Z",
-      "updatedAt": "2026-09-18T08:08:15.033Z"
+      "updatedAt": "2026-11-24T08:05:08.339Z",
+      "commit": "c3fd3f91bd022766bc1c9092361640ba78bd7fd0"
     },
     "EasyDeploy Setup": {
       "source": "hiyainc-labs/hiya-claude-plugins",
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/general/easydeploy/skills/easydeploy-setup/SKILL.md",
-      "skillFolderHash": "562ae59130eed2713606f61b4cbc7f83f13859be",
+      "skillFolderHash": "522e6b2f5a2aa2e4f5cf457028828bdcc9313f39",
       "installedAt": "2026-09-18T08:08:15.034Z",
-      "updatedAt": "2026-09-18T08:08:15.034Z"
+      "updatedAt": "2026-11-24T08:05:08.430Z",
+      "commit": "c3fd3f91bd022766bc1c9092361640ba78bd7fd0"
     },
     "EasyDeploy Validate": {
       "source": "hiyainc-labs/hiya-claude-plugins",
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/general/easydeploy/skills/easydeploy-validate/SKILL.md",
-      "skillFolderHash": "e2a03b5c9e9a86d06b80a5826455e1e3f1df33c3",
+      "skillFolderHash": "75381b76647184fe2d28f97a49995d83b2cb53f9",
       "installedAt": "2026-09-18T08:08:15.035Z",
-      "updatedAt": "2026-09-18T08:08:15.035Z"
+      "updatedAt": "2026-11-24T08:05:08.514Z",
+      "commit": "c3fd3f91bd022766bc1c9092361640ba78bd7fd0"
     },
     "EKS Kubernetes Version Upgrade": {
       "source": "hiyainc-labs/hiya-claude-plugins",
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/teams/hiya-coretech/skills/eks-k8s-version-upgrade/SKILL.md",
-      "skillFolderHash": "d9b2d3577df55a5b2362f2e5d91c3a70bf748519",
+      "skillFolderHash": "7ac2c84c5cf060661c6dad6827550dbe2c2417db",
       "installedAt": "2026-09-21T07:45:55.063Z",
-      "updatedAt": "2026-09-21T07:45:55.063Z"
+      "updatedAt": "2026-11-03T08:29:31.299Z"
     },
     "kubernetes": {
       "source": "hiyainc-labs/hiya-claude-plugins",
@@ -159,54 +148,56 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/hiyainc-labs/hiya-claude-plugins.git",
       "skillPath": "plugins/general/hiya-devtools/skills/opentofu-hiya-patterns/SKILL.md",
-      "skillFolderHash": "e6239b6133cc5dcb69bbbb95c8af49669b226f86",
+      "skillFolderHash": "6bf6140468952437757d3e95ca9ddf354e71c61e",
       "installedAt": "2026-09-21T07:45:55.068Z",
-      "updatedAt": "2026-09-21T07:45:55.068Z"
+      "updatedAt": "2026-11-21T09:18:19.982Z",
+      "commit": "268d3c0683c8202cdc5b3acaa5bf600f3a749a61"
     },
     "archify": {
       "source": "tt-a1i/archify",
       "sourceType": "github",
       "sourceUrl": "https://github.com/tt-a1i/archify.git",
       "skillPath": "archify/SKILL.md",
-      "skillFolderHash": "d5fc699feb186e8be4e2d9e86f850a8ea1b6959e",
+      "skillFolderHash": "e91df37318f9adec8b39150a2738beb4cd22bad5",
       "installedAt": "2026-09-24T07:46:39.591Z",
-      "updatedAt": "2026-10-27T08:52:08.348Z"
+      "updatedAt": "2026-11-26T08:53:31.531Z",
+      "commit": "d6b0f71f25a3337ed2fcd09c973cacf67be7baba"
     },
     "docker-build-strategies": {
       "source": "docker/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-build-strategies/SKILL.md",
-      "skillFolderHash": "550661626e962557558052ae594b0e16cb076df4",
+      "skillFolderHash": "a239f1f476a9fc06affba5aa37a28a2f2717e563",
       "installedAt": "2026-10-15T14:21:57.618Z",
-      "updatedAt": "2026-10-15T14:21:57.618Z"
+      "updatedAt": "2026-11-14T12:27:08.094Z"
     },
     "docker-compose-patterns": {
       "source": "docker/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-compose-patterns/SKILL.md",
-      "skillFolderHash": "d602abc2459830dbc66a8aae7c91d80820584f25",
+      "skillFolderHash": "5ab49d41419c84de9d528d8cc4d16d341831126a",
       "installedAt": "2026-10-15T14:21:57.620Z",
-      "updatedAt": "2026-10-15T14:21:57.620Z"
+      "updatedAt": "2026-11-14T12:27:08.172Z"
     },
     "docker-destructive-guardrails": {
       "source": "docker/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-destructive-guardrails/SKILL.md",
-      "skillFolderHash": "7a2acb5897ea48a3ff3299783574819e61fd24f7",
+      "skillFolderHash": "39018d0abf2e19c2fae1e2c00de43f6e92a3ca33",
       "installedAt": "2026-10-15T14:21:57.620Z",
-      "updatedAt": "2026-10-15T14:21:57.620Z"
+      "updatedAt": "2026-11-14T12:27:08.234Z"
     },
     "docker-project-foundations": {
       "source": "docker/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/docker/skills.git",
       "skillPath": "skills/docker-project-foundations/SKILL.md",
-      "skillFolderHash": "578fa65343962188b00a6ee642e20b1592c25f79",
+      "skillFolderHash": "fda46daf459b9a6eb13795e3d869d9dbb983f103",
       "installedAt": "2026-10-15T14:21:57.621Z",
-      "updatedAt": "2026-10-15T14:21:57.621Z"
+      "updatedAt": "2026-11-14T12:27:08.307Z"
     },
     "rust-best-practices": {
       "source": "morganlinton/beautifulrust",
@@ -225,6 +216,25 @@
       "skillFolderHash": "d2ed162f0a140a08be32fb667222d8de5a4554ac",
       "installedAt": "2026-10-26T13:12:54.105Z",
       "updatedAt": "2026-11-01T12:14:24.032Z"
+    },
+    "migrate-to-rust": {
+      "source": "google/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/google/skills.git",
+      "skillPath": "skills/developers/migrate-to-rust/SKILL.md",
+      "skillFolderHash": "82b599f72fe900dca3f1432da1e7af6bf1a20452",
+      "installedAt": "2026-11-04T18:04:48.941Z",
+      "updatedAt": "2026-11-04T18:04:48.941Z"
+    },
+    "creating-pr": {
+      "source": "spencerpauly/awesome-cursor-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/spencerpauly/awesome-cursor-skills.git",
+      "commit": "99cd2655788456cc1c685944dcf8c2de82c1ded4",
+      "skillPath": "resources/creating-pr/SKILL.md",
+      "skillFolderHash": "95a89fcc872439cfe02da9b1c269ea9ab323ddb5",
+      "installedAt": "2026-11-21T12:16:07.758Z",
+      "updatedAt": "2026-11-21T12:16:07.758Z"
     }
   },
   "dismissed": {

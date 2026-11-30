@@ -1,14 +1,15 @@
 modelRoles:
-  default: openai-codex/gpt-6.1-sol:medium
+  default: openai-codex/gpt-6.2-sol
   web: web/perplexity
   smol: openai-codex/gpt-6-luna:auto
+  plan: anthropic/claude-sonnet-5-5
 symbolPreset: nerd
 composer:
   shape: claude
 theme:
   dark: titanium
   light: light
-setupVersion: 2
+setupVersion: 3
 display:
   showTokenUsage: true
   showTurnTime: true
@@ -31,6 +32,10 @@ mnemopi:
   proactiveLinking: true
   enhancedRecall: true
   polyphonicRecall: true
+  embeddingVariant: en
+  recallRelevance: auto
+  autoRetain: true
+  llmMode: smol
 hideThinkingBlock: false
 tui:
   vimMode: true
@@ -39,13 +44,24 @@ tui:
 retry:
   fallbackChains:
     web:
-      - openai-codex/gpt-6-luna
-      - anthropic/claude-haiku-5-5
       - web/parallel
       - web/google
+      - openai-codex/gpt-6-luna
+      - anthropic/claude-haiku-5-5
 enabledProviders:
   - claude
 disabledExtensions:
   - skill:playwright
 personality: pragmatic
 extendedContext: true
+update:
+  auto: false
+autolearn:
+  enabled: true
+providers:
+  tinyModelDevice: auto
+defaultThinkingLevel: auto
+task:
+  autoParallel: suggest
+  enableEffort: false
+  enableLsp: false
